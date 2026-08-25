@@ -18,4 +18,4 @@ Currently, I am highly motivated to pivot my career toward **Medical Research an
 *   🎮 I have a background in Video Game Development and VR (I even developed a touchless point-and-click system for public spaces during COVID-19!).
 *   🏆 Participated in the 2020 Google Hashcode with my university squad.
 
-📫 **Let's connect:** [LinkedIn][www.linkedin.com/in/melchor-lafuente-84287228b]
+📫 **Let's connect:** [LinkedIn](https://www.linkedin.com/in/melchor-lafuente-84287228b)
